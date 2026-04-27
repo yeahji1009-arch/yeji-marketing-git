@@ -1,0 +1,10 @@
+google_credentials.json
+token.pickle
+*.png
+*_debug.html
+test_*.py
+find_selectors.py
+screenshot_naver.py
+debug_test.py
+__pycache__/
+*.pyc
